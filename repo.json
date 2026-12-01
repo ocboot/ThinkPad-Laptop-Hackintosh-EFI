@@ -1,0 +1,56 @@
+{
+  "repo": "ThinkPad-Laptop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Laptop",
+  "display_name": "ThinkPad Laptop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ThinkPad Laptop (5 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "amd",
+    "thinkpad"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/AMD/ThinkPad/E14 E15 Gen 2",
+      "slug": "thinkpad-e14-e15-gen2-amd-efi",
+      "title_en": "ThinkPad E14 E15 Gen 2 AMD Ryzen",
+      "folder": "ThinkPad-E14-E15-Gen-2-AMD-Ryzen",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/ThinkPad/L14 L15 Gen 1",
+      "slug": "thinkpad-l14-gen-1-r7-pro-efi",
+      "title_en": "ThinkPad L14 Gen 1 AMD R7 Pro 4750U",
+      "folder": "ThinkPad-L14-Gen-1-AMD-R7-Pro-4750U",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/ThinkPad/T14 Gen1_P14s Gen 1",
+      "slug": "thinkpad-t14-gen-1-r7-pro-efi",
+      "title_en": "ThinkPad T14 Gen 1 AMD R7 Pro 4750U",
+      "folder": "ThinkPad-T14-Gen-1-AMD-R7-Pro-4750U",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/ThinkPad/X13 Gen1_T14s Gen 1",
+      "slug": "thinkpad-x13-gen-1-r7-pro-efi",
+      "title_en": "ThinkPad X13 Gen 1 AMD R7 Pro 4750U",
+      "folder": "ThinkPad-X13-Gen-1-AMD-R7-Pro-4750U",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/ThinkPad/X395",
+      "slug": "thinkpad-x395-efi",
+      "title_en": "ThinkPad X395 Ryzen",
+      "folder": "ThinkPad-X395-Ryzen",
+      "version": "1.0.8"
+    }
+  ]
+}
