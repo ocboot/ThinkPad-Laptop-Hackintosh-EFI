@@ -17,11 +17,11 @@
 
 ## Supported Models
 
-- **ThinkPad E14 E15 Gen 2 AMD Ryzen** — [EFI Download](https://github.com/ocboot/ThinkPad-Laptop-Hackintosh-EFI/releases/download/latest/ThinkPad-E14-E15-Gen-2-AMD-Ryzen-EFI.7z) · [Details](https://ocboot.com/thinkpad-e14-e15-gen2-amd-efi/)
-- **ThinkPad L14 Gen 1 AMD R7 Pro 4750U** — [EFI Download](https://github.com/ocboot/ThinkPad-Laptop-Hackintosh-EFI/releases/download/latest/ThinkPad-L14-Gen-1-AMD-R7-Pro-4750U-EFI.7z) · [Details](https://ocboot.com/thinkpad-l14-gen-1-r7-pro-efi/)
-- **ThinkPad T14 Gen 1 AMD R7 Pro 4750U** — [EFI Download](https://github.com/ocboot/ThinkPad-Laptop-Hackintosh-EFI/releases/download/latest/ThinkPad-T14-Gen-1-AMD-R7-Pro-4750U-EFI.7z) · [Details](https://ocboot.com/thinkpad-t14-gen-1-r7-pro-efi/)
-- **ThinkPad X13 Gen 1 AMD R7 Pro 4750U** — [EFI Download](https://github.com/ocboot/ThinkPad-Laptop-Hackintosh-EFI/releases/download/latest/ThinkPad-X13-Gen-1-AMD-R7-Pro-4750U-EFI.7z) · [Details](https://ocboot.com/thinkpad-x13-gen-1-r7-pro-efi/)
-- **ThinkPad X395 Ryzen** — [EFI Download](https://github.com/ocboot/ThinkPad-Laptop-Hackintosh-EFI/releases/download/latest/ThinkPad-X395-Ryzen-EFI.7z) · [Details](https://ocboot.com/thinkpad-x395-efi/)
+- **ThinkPad E14 E15 Gen 2 AMD Ryzen** — [EFI Download](https://github.com/ocboot/ThinkPad-Laptop-Hackintosh-EFI/releases/download/latest/ThinkPad-E14-E15-Gen-2-AMD-Ryzen-EFI.7z) · [Details](https://ocboot.com/thinkpad-e14-e15-gen2-amd-hackintosh-efi/)
+- **ThinkPad L14 Gen 1 AMD R7 Pro 4750U** — [EFI Download](https://github.com/ocboot/ThinkPad-Laptop-Hackintosh-EFI/releases/download/latest/ThinkPad-L14-Gen-1-AMD-R7-Pro-4750U-EFI.7z) · [Details](https://ocboot.com/thinkpad-l14-gen-1-r7-pro-hackintosh-efi/)
+- **ThinkPad T14 Gen 1 AMD R7 Pro 4750U** — [EFI Download](https://github.com/ocboot/ThinkPad-Laptop-Hackintosh-EFI/releases/download/latest/ThinkPad-T14-Gen-1-AMD-R7-Pro-4750U-EFI.7z) · [Details](https://ocboot.com/thinkpad-t14-gen-1-r7-pro-hackintosh-efi/)
+- **ThinkPad X13 Gen 1 AMD R7 Pro 4750U** — [EFI Download](https://github.com/ocboot/ThinkPad-Laptop-Hackintosh-EFI/releases/download/latest/ThinkPad-X13-Gen-1-AMD-R7-Pro-4750U-EFI.7z) · [Details](https://ocboot.com/thinkpad-x13-gen-1-r7-pro-hackintosh-efi/)
+- **ThinkPad X395 Ryzen** — [EFI Download](https://github.com/ocboot/ThinkPad-Laptop-Hackintosh-EFI/releases/download/latest/ThinkPad-X395-Ryzen-EFI.7z) · [Details](https://ocboot.com/thinkpad-x395-hackintosh-efi/)
 
 ## Installation Guide
 
